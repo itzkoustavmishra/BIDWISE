@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+*.egg
+wheels/
+
+# Environment variables & credentials
+.env
+.env.*
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+.env.local
+*.pem
+*.key
+*credentials*.json
+*secret*.json
+
+# SQLite / local databases (may contain private company profiles & analyses)
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Uploaded tender documents
+uploads/
+backend/uploads/
+*.pdf
+
+# Node.js / Frontend
+node_modules/
+dist-ssr/
+*.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db

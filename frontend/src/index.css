@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+/*
+  OFFICIAL BIDWISE DESIGN SYSTEM: FOREST & CHAMPAGNE
+  - Deep Forest:    #183A32
+  - Warm Cream:     #E9E5D9
+  - Champagne Gold: #C6A66B
+  - Sage Green:     #A8B9A0
+  - Charcoal:       #343C38
+*/
+@theme {
+  --color-forest: #183A32;
+  --color-forest-dark: #112923;
+  --color-forest-light: #224D43;
+  --color-cream: #E9E5D9;
+  --color-cream-light: #F3F0E8;
+  --color-cream-dark: #DDD7C7;
+  --color-champagne: #C6A66B;
+  --color-champagne-dark: #A6864C;
+  --color-champagne-light: #E2CFA8;
+  --color-sage: #A8B9A0;
+  --color-sage-light: #CFD9CA;
+  --color-sage-dark: #74886C;
+  --color-charcoal: #343C38;
+  --color-charcoal-muted: #56615C;
+}
+
+:root {
+  --bidwise-forest: #183A32;
+  --bidwise-cream: #E9E5D9;
+  --bidwise-cream-elevated: #F5F2EA;
+  --bidwise-champagne: #C6A66B;
+  --bidwise-sage: #A8B9A0;
+  --bidwise-charcoal: #343C38;
+  --bidwise-border: rgba(24, 58, 50, 0.14);
+}
+
+html,
+body {
+  background-color: var(--bidwise-cream);
+  color: var(--bidwise-charcoal);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+.font-editorial {
+  font-family: "Georgia", "Cambria", "Times New Roman", Times, serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@layer components {
+  .bw-card {
+    background-color: #F5F2EA;
+    border: 1px solid rgba(24, 58, 50, 0.14);
+    border-radius: 0.75rem;
+  }
+}
+
+.bw-input {
+  width: 100%;
+  background-color: #FFFFFF;
+  border: 1px solid rgba(24, 58, 50, 0.22);
+  border-radius: 0.5rem;
+  padding: 0.625rem 0.875rem;
+  color: #343C38;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  outline: none;
+}
+
+.bw-input::placeholder {
+  color: rgba(52, 60, 56, 0.45);
+}
+
+.bw-input:focus {
+  border-color: #183A32;
+  box-shadow: 0 0 0 3px rgba(198, 166, 107, 0.28);
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #183A32 !important;
+  }
+}
